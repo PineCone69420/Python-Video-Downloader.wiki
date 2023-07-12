@@ -1,5 +1,7 @@
 _**This is a quick and dirty guide. I will eventually format this to a proper guide.**_
 
+**Since I have "_Small Brain_", PVD requires a profile folder to work at all. In the future I will make this requirement optional.**
+
 If PVD brought you to this page, it is because you do not have your cookies set up properly, and a video you tried to download requires you to be logged in. This can happen with Twitter, as you now need to be logged in to see tweets at all.
 
 Right now I only have Firefox support implemented. I have _**no plans**_ to implement Chromium browser support at this time.
