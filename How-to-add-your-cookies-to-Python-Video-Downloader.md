@@ -1,5 +1,35 @@
-**This guide will eventually be formatted properly!**
+_**This is a quick and dirty guide. I will eventually format this to a proper guide.**_
 
-In order to pass cookies to PVD, you must edit line 1146 and go to
+If PVD brought you to this page, it is because you do not have your cookies set up properly, and a video you tried to download requires you to be logged in. This can happen with Twitter, as you now need to be logged in to see tweets at all.
 
-[yes]( %appdata%Roaming\Mozilla\Firefox\Profiles)
+Right now I only have Firefox support implemented. I have _**no plans**_ to implement Chromium browser support at this time.
+
+### Firefox:
+
+1. Go to %appdata%\Mozilla\Firefox\Profiles
+
+2. Find the folder that is associated with your session. I use the "Date Modified" column to find the most recent access date.
+
+3. Copy the name of the folder
+
+4. Use Notepad or your favorite text editor of choice to open "Python Video Downloader - yt-dlp - v1.02.py"
+
+5. Scroll down to line 1146 or newer the very bottom till you see the following:
+
+`cookie = ('firefox', 'PASTE PROFILE FOLDER NAME HERE', None, 'userContextPersonal.label')`
+
+* Replace "PASTE PROFILE FOLDER NAME HERE" with the name of the folder you copied earlier. It should look like this: 07oa3ig4.default-release
+
+Now you should see this: `cookie = ('firefox', '07oa3ig4.default-release', None, 'userContextPersonal.label')`
+
+6. Click [here](https://addons.mozilla.org/en-US/firefox/addon/multi-account-containers/) to download the Firefox Containers Extension (required to allow access to cookies, I am not sure if yt-dlp is purposely not looking in the right spot, but when I tried without the extension it always complained that it found 0 cookies. This was fixed with the containers extension.)
+
+7. Open your website of choice and right click the tab and hover over "Open in New Container Tab", then click "Personal". It should open the tab with a blue line on the top of the tab.
+
+8. Log into your website of choice.
+
+9. ???
+
+10. Profit!
+
+You WILL have to open the tab in the Personal container every few days otherwise you will be logged out and have to repeat steps 7-10 again.
