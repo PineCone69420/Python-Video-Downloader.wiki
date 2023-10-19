@@ -1,10 +1,10 @@
 _**This is a quick and dirty guide. I will eventually format this to a proper guide. If you have any problems, make an issue.**_
 
-**Since I have "_Small Brain_", PVD requires a profile folder to work at all. In the future I will make this requirement optional.**
+**Since I have "_Small Brain_", PVD requires a profile folder to work at all. In the future, I will make this requirement optional.**
 
-If PVD brought you to this page, it is because you do not have your cookies set up properly, and a video you tried to download requires you to be logged in. This can happen with Twitter, as you now need to be logged in to see tweets at all, including NSFW tweets.
+If PVD brought you to this page, it is because you do not have your cookies set up properly, and a video you tried to download requires you to be logged in. This can happen with Twitter, as you need to be logged in to see tweets, including NSFW tweets.
 
-Right now I only have Firefox support implemented. I have _**no plans**_ to implement Chromium browser support at this time. (however it shouldn't be impossible.)
+Right now, I only have Firefox support implemented. I have _**no plans**_ to implement Chromium browser support at this time. (however, it shouldn't be impossible.)
 
 ### Current Method:
 
@@ -12,7 +12,7 @@ Versions 1.04 and above use cookies.txt to pass cookies to PVD.
 
 If a cookies.txt is not found, it will be created when you run the script.
 
-The syntax is as follows (the layout is broken, but you get the idea. thanks github.):
+The syntax is as follows (the layout is broken, but you get the idea. thanks GitHub.):
 
 _# cookies.txt for Python Video Downloader by PineCone_
 
@@ -25,11 +25,11 @@ PROFILE NAME GOES HERE (this is where you put your profile folder name if you ar
 _# Linux:_
 PROFILE NAME GOES HERE (this is where you put your profile folder name if you are on Linux)
 
-Once that is complete, you must download the Firefox Containers Extenstion.
+Once that is complete, you must download the Firefox Containers Extension.
 
-1. Click [here](https://addons.mozilla.org/en-US/firefox/addon/multi-account-containers/) to download the Firefox Containers Extension (required to allow access to cookies, I am not sure if yt-dlp is purposely not looking in the right spot, but when I tried without the extension it always complained that it found 0 cookies. This was fixed with the containers extension.)
+1. Click [here](https://addons.mozilla.org/en-US/firefox/addon/multi-account-containers/) to download the Firefox Containers Extension (required to allow access to cookies; I am not sure if yt-dlp is purposely not looking in the right spot, but when I tried without the extension it always complained that it found 0 cookies. This was fixed with the containers extension.)
 
-2. Open your website of choice and right click the tab and hover over "Open in New Container Tab", then click "Personal". It should open the tab with a blue line on the top of the tab.
+2. Open your website of choice and right-click the tab and hover over "Open in New Container Tab", then click "Personal". It should open the tab with a blue line on the top of the tab.
 
 3. Log into your website of choice.
 
@@ -37,7 +37,7 @@ Once that is complete, you must download the Firefox Containers Extenstion.
 
 5. Profit!
 
-You WILL have to open the tab in the Personal container every few days otherwise, you will be logged out and have to repeat steps 1-5 again.
+You WILL have to open the tab in the Personal container every few days to refresh the login token. Otherwise, you will be logged out and have to repeat steps 1-5 again.
 
 ### OLD METHOD (Applies to any version below 1.04)
 
@@ -59,9 +59,11 @@ You WILL have to open the tab in the Personal container every few days otherwise
 
 Now you should see this: `cookie = ('firefox', '07oa3ig4.default-release', None, 'userContextPersonal.label')`
 
-6. Click [here](https://addons.mozilla.org/en-US/firefox/addon/multi-account-containers/) to download the Firefox Containers Extension (required to allow access to cookies, I am not sure if yt-dlp is purposely not looking in the right spot, but when I tried without the extension it always complained that it found 0 cookies. This was fixed with the containers extension.)
+6. Click [here](https://addons.mozilla.org/en-US/firefox/addon/multi-account-containers/) to download the Firefox Containers Extension (required to allow access to cookies; I am not sure if yt-dlp is purposely not looking in the right spot, but when I tried without the extension it always complained that it found 0 cookies. This was fixed with the containers extension.)
 
-7. Open your website of choice and right click the tab and hover over "Open in New Container Tab", then click "Personal". It should open the tab with a blue line on the top of the tab.
+7. Open your website of choice and right-click the tab and hover over "Open in New Container Tab", then click "Personal". It should open the tab with a blue line on the top of the tab.
+[cookies.txt](https://github.com/jose011974/Python-Video-Downloader/files/13038741/cookies.txt)
+
 
 8. Log into your website of choice.
 
@@ -69,4 +71,4 @@ Now you should see this: `cookie = ('firefox', '07oa3ig4.default-release', None,
 
 10. Profit!
 
-You WILL have to open the tab in the Personal container every few days otherwise you will be logged out and have to repeat steps 7-10 again.
+You WILL have to open the tab in the Personal container every few days to refresh the login token. Otherwise, you will be logged out and have to repeat steps 7-10 again.
