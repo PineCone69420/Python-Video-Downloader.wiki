@@ -1,3 +1,5 @@
+# THIS IS OUTDATED. THIS NO LONGER WORKS WITH VERSIONS OF FIREFOX 122 OR HIGHER! IT IS HERE FOR ARCHIVAL PURPOSES.
+
 _**This is a quick and dirty guide. I will eventually format this to a proper guide. If you have any problems, make an issue.**_
 
 **Since I have "_Small Brain_", PVD requires a profile folder to work at all. In the future, I will make this requirement optional.**
