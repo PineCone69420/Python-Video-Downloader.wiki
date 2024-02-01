@@ -1,4 +1,6 @@
-# THIS IS OUTDATED. THIS NO LONGER WORKS WITH VERSIONS OF FIREFOX 122 OR HIGHER! IT IS HERE FOR ARCHIVAL PURPOSES.
+# This is no longer a valid way to pass cookies for version 1.04b or higher of PYD!
+
+# Versions 1.04a or lower can use this guide.
 
 _**This is a quick and dirty guide. I will eventually format this to a proper guide. If you have any problems, make an issue.**_
 
