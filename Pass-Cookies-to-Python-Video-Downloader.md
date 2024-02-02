@@ -1,7 +1,7 @@
 # Introduction
 On January 23, 2024, Mozilla introduced Firefox version 122.
 
-This version introduced many features and fixes, however it broke the ability to bake cookies in PYD.
+This version introduced many features and fixes, however it broke the ability to bake cookies in PVD.
 
 The issue is found in the name of the "Personal" container. Specifically, instead of showing:
 
@@ -22,7 +22,7 @@ In order to fix this bug, you will need to perform the following steps:
 NOTE: Ensure you are running Firefox v.122 or higher! If you are not, you can continue to use 1.04a.
 You can check your version by clicking the hamburger menu (3 horizontal lines) on the top right under the X button, then click `Help` and `About Firefox`
 
-1. Download version 1.04b of PYD found [here](https://github.com/jose011974/Python-Video-Downloader/releases).
+1. Download version 1.04b of PVD found [here](https://github.com/jose011974/Python-Video-Downloader/releases).
 
 2. Delete version 1.04a and replace it with 1.04b
 
