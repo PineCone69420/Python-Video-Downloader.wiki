@@ -1,7 +1,7 @@
 # NOTE: When you complete the steps in this wiki page, please follow these additional steps: [Additional Steps](https://github.com/jose011974/Python-Video-Downloader/wiki/Pass-Cookies-to-Python-Video-Downloader)
 
 # Introduction
-Some versions of PYD use a text file called `cookies.txt` to pass cookies onto yt-dlp.
+Some versions of PVD use a text file called `cookies.txt` to pass cookies onto yt-dlp.
 
 In order to setup `cookies.txt` you must:
 
